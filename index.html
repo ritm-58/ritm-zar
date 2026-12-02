@@ -9,10 +9,20 @@
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <path id="ritm-i" d="M 24 44 C 30 20, 52 16, 52 36 C 52 58, 28 84, 30 104 C 32 122, 54 118, 66 92 L 84 52 C 92 32, 112 30, 110 52 C 108 74, 92 96, 96 112 C 99 122, 114 118, 120 102" />
+  </defs>
+</svg>
+
 <header>
   <div class="w">
-    <a class="logo" href="#top">РИТМ<span></span></a>
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 140 130" width="32" height="30"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="24" stroke-linecap="round"/><circle cx="96" cy="18" r="10" fill="#f9c835"/></svg>
+      РИТМ
+    </a>
     <nav>
+      <a href="#mood">Твой ритм</a>
       <a href="#spaces">Пространства</a>
       <a href="#afisha">Афиша</a>
       <a href="#book">Бронь</a>
@@ -20,120 +30,211 @@
   </div>
 </header>
 
-<div class="hero" id="top">
-  <svg class="bg" aria-hidden="true">
-    <defs>
-      <pattern id="p" width="180" height="180" patternUnits="userSpaceOnUse">
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-          <g transform="translate(30 20) scale(.8)">
-            <path d="M30 42C8 34 14 74 32 96 44 110 52 62 58 42 58 78 64 102 86 96 104 90 98 68 82 72" stroke="#FF77BD"/>
-            <circle cx="60" cy="13" r="8" fill="#F8C732" stroke="none"/>
-          </g>
-          <g transform="translate(120 110) scale(.7)">
-            <path d="M30 42C8 34 14 74 32 96 44 110 52 62 58 42 58 78 64 102 86 96 104 90 98 68 82 72" stroke="#F6F1E7"/>
-            <circle cx="60" cy="13" r="8" fill="#F8C732" stroke="none"/>
-          </g>
-        </g>
-      </pattern>
-    </defs>
-    <rect width="100%" height="100%" fill="url(#p)"/>
+<section class="hero" id="top">
+  <svg class="hero-bubbles" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice">
+    <path d="M -30 90 C 60 30, 140 40, 130 120 C 120 200, 40 240, 110 290 C 180 340, 260 220, 310 150" fill="none" stroke="#009e73" stroke-width="28" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 1230 380 C 1100 430, 1020 400, 1040 310 C 1060 220, 1150 170, 1080 110 C 1010 50, 920 160, 870 240" fill="none" stroke="#9d8bf4" stroke-width="28" stroke-linecap="round" opacity="0.5"/>
+    <rect x="70" y="340" width="90" height="58" rx="22" fill="#f46036"/>
+    <path d="M 102 366 Q 107 372 112 366 M 120 366 Q 125 372 130 366 M 110 376 Q 116 382 122 376" fill="none" stroke="#191720" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="640" y="45" width="100" height="62" rx="24" fill="#f9c835"/>
+    <circle cx="678" cy="72" r="3" fill="#191720"/><circle cx="704" cy="72" r="3" fill="#191720"/>
+    <path d="M 685 80 Q 691 86 697 80" fill="none" stroke="#191720" stroke-width="2.6" stroke-linecap="round"/>
   </svg>
 
   <div class="w hero-grid">
-    <div class="hc reveal">
-      <span class="pill">Пространство под ваше желание</span>
-      <h1>РИТМ Заречного</h1>
-      <p style="font-weight:800;font-size:20px">Один бренд, три пространства и город, который движется вместе с нами.</p>
-      <a class="btn pk" href="#afisha">Смотреть афишу</a>
-      <a class="btn" href="#book">Забронировать зал</a>
+    <div class="reveal">
+      <span class="kicker">Заречный • Пространство под ваше желание</span>
+      <h1>Ритм начинается <span>с тебя</span></h1>
+      <p class="hero-lead">Один бренд, три живых пространства и город, который движется вместе с нами. Работай, пой, проводи ивенты и находи своих людей.</p>
+      <div class="hero-btns">
+        <a class="btn btn-pink" href="#afisha">Смотреть афишу</a>
+        <a class="btn btn-yellow" href="#book">Забронировать зал</a>
+      </div>
     </div>
 
-    <div class="mascot-stage reveal" id="mascot-btn" title="Нажми на Ритмика!">
-      <svg class="mascot-main" viewBox="0 0 130 140" aria-label="Маскот Ритмик в наушниках">
-        <path d="M24 62C24 28 96 28 96 62" fill="none" stroke="#191720" stroke-width="6" stroke-linecap="round"/>
-        <rect x="14" y="52" width="14" height="26" rx="7" fill="#F8C732" stroke="#191720" stroke-width="3"/>
-        <rect x="92" y="52" width="14" height="26" rx="7" fill="#F8C732" stroke="#191720" stroke-width="3"/>
-        <path d="M35 38C13 30 19 70 37 92 49 106 57 58 63 38 63 74 69 98 91 92 109 86 103 64 87 68" fill="none" stroke="#FF77BD" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="51" cy="70" r="3.5" fill="#191720"/>
-        <circle cx="71" cy="70" r="3.5" fill="#191720"/>
-        <path d="M55 79q6 7 12 0" stroke="#191720" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <path d="M43 108v20h15M81 104v24h15" stroke="#191720" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <div class="mascot-card reveal" id="mascot-btn" title="Нажми на Ритмика!">
+      <svg class="mascot-svg" viewBox="0 0 210 210">
+        <path d="M 85 152 L 80 185 L 64 185" fill="none" stroke="#191720" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 122 152 L 132 182 L 148 178" fill="none" stroke="#191720" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 60 102 Q 36 82 42 62" fill="none" stroke="#191720" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M 148 104 Q 172 84 168 64" fill="none" stroke="#191720" stroke-width="3.4" stroke-linecap="round"/>
+        <g transform="translate(32, 26) scale(1.05)">
+          <use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/>
+        </g>
+        <path d="M 74 86 C 74 52, 128 52, 128 86" fill="none" stroke="#191720" stroke-width="5" stroke-linecap="round"/>
+        <rect x="65" y="78" width="14" height="24" rx="7" fill="#f9c835" stroke="#191720" stroke-width="2.6"/>
+        <rect x="123" y="78" width="14" height="24" rx="7" fill="#f9c835" stroke="#191720" stroke-width="2.6"/>
+        <path d="M 88 88 Q 93 83 98 88" fill="none" stroke="#191720" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M 105 88 Q 110 83 115 88" fill="none" stroke="#191720" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M 94 98 Q 102 108 110 98" fill="none" stroke="#191720" stroke-width="2.8" stroke-linecap="round"/>
+        <text x="155" y="46" font-size="20" fill="#009e73" font-weight="900">♪</text>
+        <text x="45" y="42" font-size="16" fill="#9d8bf4" font-weight="900">♫</text>
       </svg>
-      <div class="mascot-bubble" id="mascot-text">Привет! Я Ритмик. Нажми на меня!</div>
+      <strong style="font-family:'Unbounded',sans-serif; font-size:15px;">Привет! Я РИТМИК</strong>
+      <div class="bubble-reply" id="mascot-text">Нажми на меня — поймаем волну!</div>
     </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>У КАЖДОГО СВОЙ РИТМ <b>★</b></span>
+    <span>КОВОРКИНГ • ЛОББИ • ИВЕНТЫ <b>★</b></span>
+    <span>РИТМ НАЧИНАЕТСЯ С ТЕБЯ <b>★</b></span>
+    <span>ЗАРЕЧНЫЙ ДВИЖЕТСЯ С НАМИ <b>★</b></span>
+    <span>У КАЖДОГО СВОЙ РИТМ <b>★</b></span>
+    <span>КОВОРКИНГ • ЛОББИ • ИВЕНТЫ <b>★</b></span>
+    <span>РИТМ НАЧИНАЕТСЯ С ТЕБЯ <b>★</b></span>
+    <span>ЗАРЕЧНЫЙ ДВИЖЕТСЯ С НАМИ <b>★</b></span>
   </div>
 </div>
 
-<section>
+<section id="mood">
   <div class="w">
-    <div class="sec-head reveal">
-      <h2>Для кого РИТМ</h2>
+    <div class="sec-top reveal">
+      <h2>Какой у тебя ритм сегодня?</h2>
+      <span class="kicker" style="background:var(--yellow); margin:0;">Нажми на состояние Ритмика</span>
     </div>
-    <div class="g">
-      <div class="c reveal"><b class="n">01</b><h3>Организаторы и локальные бренды</h3><p>Проводите стендапы, лекции и кинопоказы? Здесь готовая площадка.</p></div>
-      <div class="c reveal"><b class="n">02</b><h3>Студенты и молодые специалисты</h3><p>Место для учёбы, удалённой работы и знакомств.</p></div>
-      <div class="c reveal"><b class="n">03</b><h3>Семьи и гости города</h3><p>Банкеты, праздники и большие события выходного дня.</p></div>
+    <div class="grid-4 reveal" id="mood-grid">
+      <div class="mood-card active" data-tip="🎧 Тебе в Музыкальное лобби! Бери кофе, включай любимый трек или приходи на вечерний квартирник.">
+        <svg viewBox="0 0 180 180" width="110" height="110">
+          <path d="M 72 132 L 68 160 L 54 160 M 104 132 L 112 158 L 126 154" fill="none" stroke="#191720" stroke-width="3.2" stroke-linecap="round"/>
+          <g transform="translate(26, 22) scale(0.9)"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/></g>
+          <path d="M 62 74 C 62 44, 110 44, 110 74" fill="none" stroke="#191720" stroke-width="4.5" stroke-linecap="round"/>
+          <rect x="54" y="67" width="12" height="21" rx="6" fill="#f9c835" stroke="#191720" stroke-width="2.4"/>
+          <rect x="106" y="67" width="12" height="21" rx="6" fill="#f9c835" stroke="#191720" stroke-width="2.4"/>
+          <path d="M 74 76 Q 79 71 84 76 M 90 76 Q 95 71 100 76 M 80 86 Q 87 94 94 86" fill="none" stroke="#191720" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <h3>Поймал волну</h3>
+      </div>
+
+      <div class="mood-card" data-tip="💻 Тебе в Коворкинг! Тихая зона, столы с розетками, переговорка и зерновой кофе для глубокой работы.">
+        <svg viewBox="0 0 180 180" width="110" height="110">
+          <path d="M 74 132 L 74 160 L 60 160 M 104 132 L 104 160 L 118 160" fill="none" stroke="#191720" stroke-width="3.2" stroke-linecap="round"/>
+          <g transform="translate(26, 22) scale(0.9)"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/></g>
+          <circle cx="77" cy="76" r="9" fill="#fff" stroke="#191720" stroke-width="2.4"/><circle cx="78" cy="76" r="2.8" fill="#191720"/>
+          <circle cx="97" cy="76" r="9" fill="#fff" stroke="#191720" stroke-width="2.4"/><circle cx="96" cy="76" r="2.8" fill="#191720"/>
+          <line x1="86" y1="76" x2="88" y2="76" stroke="#191720" stroke-width="2.4"/>
+          <path d="M 82 90 Q 87 95 92 90" fill="none" stroke="#191720" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <h3>Глубокий фокус</h3>
+      </div>
+
+      <div class="mood-card" data-tip="🎤 Тебе в Зону развлечений! Стендап-вечера, музыкальное лото, кинопоказы и живой джем со сценой.">
+        <svg viewBox="0 0 180 180" width="110" height="110">
+          <path d="M 72 130 L 56 154 L 44 148 M 104 130 L 122 154 L 134 148" fill="none" stroke="#191720" stroke-width="3.2" stroke-linecap="round"/>
+          <g transform="translate(26, 22) scale(0.9)"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/></g>
+          <circle cx="77" cy="75" r="6" fill="#fff" stroke="#191720" stroke-width="2.2"/><circle cx="77" cy="75" r="2.8" fill="#191720"/>
+          <circle cx="96" cy="75" r="6" fill="#fff" stroke="#191720" stroke-width="2.2"/><circle cx="96" cy="75" r="2.8" fill="#191720"/>
+          <path d="M 78 88 Q 87 102 96 88 Z" fill="#191720"/>
+        </svg>
+        <h3>Живой джем</h3>
+      </div>
+
+      <div class="mood-card" data-tip="🌿 Тебе в Лаунж-зону! Мягкие пуфы, настольные игры и перезагрузка после учёбы или работы.">
+        <svg viewBox="0 0 180 180" width="110" height="110">
+          <path d="M 70 132 Q 52 146 78 150 M 106 132 Q 124 146 98 150" fill="none" stroke="#191720" stroke-width="3.2" stroke-linecap="round"/>
+          <g transform="translate(26, 24) scale(0.9)"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/></g>
+          <path d="M 72 78 Q 77 84 82 78 M 91 78 Q 96 84 101 78 M 82 90 Q 86.5 94 91 90" fill="none" stroke="#191720" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <h3>Пауза и чилл</h3>
+      </div>
+    </div>
+    <div class="mood-advice reveal" id="mood-advice">
+      <span>🎧 Тебе в Музыкальное лобби! Бери кофе, включай любимый трек или приходи на вечерний квартирник.</span>
     </div>
   </div>
 </section>
-<section id="spaces" style="background:var(--card)">
+<section style="background:var(--paper); border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
   <div class="w">
-    <div class="sec-head reveal">
-      <h2>Три пространства</h2>
-      <svg class="mini-mascot" viewBox="0 0 120 130" aria-label="Ритмик в очках">
-        <path d="M30 30C8 22 14 62 32 84 44 98 52 50 58 30 58 66 64 90 86 84 104 78 98 56 82 60" fill="none" stroke="#FF77BD" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="46" cy="64" r="9" fill="#FFFDF9" stroke="#191720" stroke-width="3"/>
-        <circle cx="68" cy="64" r="9" fill="#FFFDF9" stroke="#191720" stroke-width="3"/>
-        <line x1="55" y1="64" x2="59" y2="64" stroke="#191720" stroke-width="3"/>
-        <circle cx="46" cy="64" r="3" fill="#191720"/>
-        <circle cx="68" cy="64" r="3" fill="#191720"/>
-        <path d="M52 77q5 4 10 0" stroke="#191720" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <path d="M38 104v18h14M76 100v22h14" stroke="#191720" stroke-width="3" fill="none" stroke-linecap="round"/>
-      </svg>
+    <div class="sec-top reveal">
+      <h2>Для кого РИТМ</h2>
     </div>
-    <div class="g">
-      <div class="c z2 reveal"><span class="zone-badge">02 • Глубокий фокус</span><h3>Коворкинг</h3><p>Столы с розетками, быстрый Wi-Fi, переговорки и тихие зоны для учёбы и работы.</p></div>
-      <div class="c z1 reveal"><span class="zone-badge">04 • Живой джем</span><h3>Развлечения</h3><p>Музыкальное лото, стендапы, кинопоказы, лекции и квартирники каждый месяц.</p></div>
-      <div class="c z3 reveal"><span class="zone-badge">08 • Большой формат</span><h3>Банкетный зал</h3><p>Просторная площадка для крупных событий: банкеты, концерты, форумы и праздники.</p></div>
+    <div class="grid-3">
+      <div class="card c-yellow reveal">
+        <span class="num-pill">01 • ИВЕНТЫ</span>
+        <h3>Организаторы и бренды</h3>
+        <p>Проводите стендапы, лекции, маркеты и кинопоказы? Здесь готовая сцена, свет и звук.</p>
+      </div>
+      <div class="card c-pink reveal">
+        <span class="num-pill">02 • ФОКУС</span>
+        <h3>Студенты и профи</h3>
+        <p>Место для учёбы, удалённой работы, воркшопов и новых знакомств в Заречном.</p>
+      </div>
+      <div class="card c-purple reveal">
+        <span class="num-pill">03 • ПРАЗДНИК</span>
+        <h3>Семьи и гости города</h3>
+        <p>Банкеты, дни рождения, квартирники и большие события выходного дня.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="afisha">
+<section id="spaces">
   <div class="w">
-    <div class="sec-head reveal">
-      <h2>Афиша</h2>
+    <div class="sec-top reveal">
+      <h2>Три пространства</h2>
     </div>
+    <div class="grid-3">
+      <div class="card c-green reveal">
+        <span class="num-pill">ЗОНА 01</span>
+        <h3>Коворкинг</h3>
+        <p>Столы с розетками, быстрый Wi-Fi, кофе-поинт, переговорки и тихие зоны для учёбы и работы.</p>
+      </div>
+      <div class="card c-orange reveal">
+        <span class="num-pill">ЗОНА 02</span>
+        <h3>Развлечения</h3>
+        <p>Музыкальное лото, стендапы, кинопоказы, лекции и квартирники каждый месяц.</p>
+      </div>
+      <div class="card c-yellow reveal">
+        <span class="num-pill">ЗОНА 03</span>
+        <h3>Банкетный зал</h3>
+        <p>Просторная площадка для крупных событий: банкеты, концерты, форумы и праздники.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="afisha" style="background:var(--paper); border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
+  <div class="w">
+    <div class="sec-top reveal">
+      <h2>Афиша событий</h2>
+      <svg viewBox="0 0 180 180" width="82" height="82" aria-label="Ритмик с рупором">
+        <path d="M 74 132 L 74 160 L 60 160 M 104 132 L 104 160 L 118 160" fill="none" stroke="#191720" stroke-width="3.2" stroke-linecap="round"/>
+        <g transform="translate(26, 22) scale(0.9)"><use href="#ritm-i" fill="none" stroke="#ff77bd" stroke-width="25" stroke-linecap="round"/></g>
+        <circle cx="76" cy="74" r="3" fill="#191720"/><circle cx="90" cy="74" r="3" fill="#191720"/>
+        <ellipse cx="80" cy="86" rx="5" ry="6" fill="#191720"/>
+        <polygon points="74,84 42,68 42,102" fill="#f9c835" stroke="#191720" stroke-width="2.4" stroke-linejoin="round"/>
+        <line x1="34" y1="76" x2="24" y2="72" stroke="#f46036" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="34" y1="85" x2="22" y2="85" stroke="#f46036" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="34" y1="94" x2="24" y2="98" stroke="#f46036" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+    </div>
+
     <div class="chips reveal" id="chips">
-      <button class="chip" data-f="all" aria-pressed="true">Все</button>
+      <button class="chip" data-f="all" aria-pressed="true">Все события</button>
       <button class="chip" data-f="ent" aria-pressed="false">Развлечения</button>
       <button class="chip" data-f="cow" aria-pressed="false">Коворкинг</button>
       <button class="chip" data-f="ban" aria-pressed="false">Большие события</button>
     </div>
-    <div class="g" id="ev">
-      <div class="c ev reveal" data-k="ent"><div><span class="tag" style="background:var(--pk)">Развлечения</span><h3>Музыкальное лото</h3><p class="mut">Скоро в афише</p></div></div>
-      <div class="c ev reveal" data-k="ent"><div><span class="tag" style="background:var(--pk)">Развлечения</span><h3>Стендап-вечер</h3><p class="mut">Скоро в афише</p></div></div>
-      <div class="c ev reveal" data-k="ent"><div><span class="tag" style="background:var(--pk)">Развлечения</span><h3>Кинопоказ и обсуждение</h3><p class="mut">Скоро в афише</p></div></div>
-      <div class="c ev reveal" data-k="ent"><div><span class="tag" style="background:var(--pk)">Развлечения</span><h3>Квартирник</h3><p class="mut">Скоро в афише</p></div></div>
-      <div class="c ev reveal" data-k="cow"><div><span class="tag" style="background:#6fe0b8">Коворкинг</span><h3>Лекция для студентов и профи</h3><p class="mut">Скоро в афише</p></div></div>
-      <div class="c ev reveal" data-k="ban"><div><span class="tag" style="background:var(--li)">Большие события</span><h3>Городской маркет и форум</h3><p class="mut">Скоро в афише</p></div></div>
+
+    <div class="grid-3" id="ev">
+      <div class="card ev reveal" data-k="ent"><span class="tag" style="background:var(--pink)">Развлечения</span><h3>Музыкальное лото</h3><p>Угадываем треки, поём хором и выигрываем призы. Скоро в афише.</p></div>
+      <div class="card ev reveal" data-k="ent"><span class="tag" style="background:var(--pink)">Развлечения</span><h3>Стендап-вечер</h3><p>Открытый микрофон и проверенный юмор от комиков региона. Скоро в афише.</p></div>
+      <div class="card ev reveal" data-k="ent"><span class="tag" style="background:var(--pink)">Развлечения</span><h3>Кинопоказ и обсуждение</h3><p>Смотрим культовое кино на большом экране за чашкой кофе. Скоро в афише.</p></div>
+      <div class="card ev reveal" data-k="ent"><span class="tag" style="background:var(--pink)">Развлечения</span><h3>Акустический квартирник</h3><p>Живой звук, ламповая атмосфера и локальные музыканты. Скоро в афише.</p></div>
+      <div class="card ev reveal" data-k="cow"><span class="tag" style="background:var(--green); color:#fff;">Коворкинг</span><h3>Воркшоп для студентов и профи</h3><p>Практика, нетворкинг и разбор реальных кейсов. Скоро в афише.</p></div>
+      <div class="card ev reveal" data-k="ban"><span class="tag" style="background:var(--yellow)">Большие события</span><h3>Городской маркет и форум</h3><p>Локальные бренды Заречного, музыка и лекции весь день. Скоро в афише.</p></div>
     </div>
   </div>
 </section>
 
-<section id="book" style="background:var(--card)">
+<section id="book">
   <div class="w">
-    <div class="book-wrap reveal">
-      <div class="sec-head">
+    <div class="book-box reveal">
+      <div class="sec-top">
         <h2>Забронировать пространство</h2>
-        <svg class="mini-mascot" viewBox="0 0 120 130" aria-label="Ритмик приветствует">
-          <path d="M30 30C8 22 14 62 32 84 44 98 52 50 58 30 58 66 64 90 86 84 104 78 98 56 82 60" fill="none" stroke="#FF77BD" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M88 54L108 36" stroke="#FF77BD" stroke-width="10" stroke-linecap="round"/>
-          <circle cx="46" cy="66" r="3.2" fill="#191720"/>
-          <circle cx="66" cy="66" r="3.2" fill="#191720"/>
-          <path d="M50 74q6 6 12 0" stroke="#191720" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-          <path d="M38 104v18h14M76 100v22h14" stroke="#191720" stroke-width="3" fill="none" stroke-linecap="round"/>
-        </svg>
+        <span class="kicker" style="background:var(--yellow); margin:0;">Ответим в Telegram или по звонку</span>
       </div>
       <form id="bform">
         <label>Ваше имя<input name="name" required placeholder="Алина"></label>
@@ -147,7 +248,7 @@
         </label>
         <label>Желаемая дата<input type="date" name="date"></label>
         <label class="full">Формат и пожелания<textarea name="note" rows="3" placeholder="Например: стендап на 40 человек или бронь стола на день"></textarea></label>
-        <div class="full"><button class="btn pk" type="submit">Отправить заявку</button></div>
+        <div class="full"><button class="btn btn-yellow" type="submit">Отправить заявку</button></div>
       </form>
       <div id="out"></div>
     </div>
@@ -155,8 +256,8 @@
 </section>
 
 <footer>
-  <div class="w foot-grid">
-    <div><strong>РИТМ Заречного</strong> — пространство под ваше желание</div>
+  <div class="w foot-flex">
+    <div><strong style="font-family:'Unbounded',sans-serif; color:var(--pink);">РИТМ Заречного</strong> — ритм начинается с тебя</div>
     <div>г. Заречный • Соцсети проекта</div>
   </div>
 </footer>
